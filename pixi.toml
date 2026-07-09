@@ -1,6 +1,6 @@
 [workspace]
 authors = ["ben <ben.uzh@proton.me>"]
-channels = ["conda-forge", "bioconda"]
+channels = ["conda-forge", "bioconda", "https://prefix.dev/almost-conductor"]
 name = "scanpy"
 platforms = ["linux-64"]
 version = "0.1.0"

@@ -1,7 +1,8 @@
 # OmniBenchmark Module Configuration
 
 entrypoints:
-  normalize: normalize_pflog.py
+  normalize-pflog-py: normalize_pflog.py
+  normalize-pflog-r: normalize_pflog.R
 
 # common code
 # `pixi run -e dev sync` (from this module root) refreshes it.

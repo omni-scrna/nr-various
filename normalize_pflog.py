@@ -39,6 +39,7 @@ import numpy as np
 from scipy import sparse
 import anndata as ad
 import scanpy as sc
+from norm_sparse import norm_clr
 from scclr_pflog import normalize_pflog
 
 sys.path.insert(0, str(Path(__file__).parent / "src"))  # vendored `common` (src/common) + module-local writers
@@ -64,9 +65,14 @@ def _normalize_pflog(adata):
     adata.X = normalize_pflog(sparse.csr_matrix(adata.X))
     return adata
 
+def normalize_clr(adata, c=1.0):
+    adata.X = norm_clr(sparse.csr_matrix(adata.X), c=c)
+    return adata
+
 
 NORMALIZATIONS = {
-    "PFlog": _normalize_pflog,
+    #"PFlogScclr": _normalize_pflog,
+    "PFlog": normalize_clr,
 }
 
 
