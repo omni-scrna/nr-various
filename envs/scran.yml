@@ -1,0 +1,22 @@
+name: scran
+channels:
+  - conda-forge
+  - bioconda
+  - https://prefix.dev/almost-conductor
+  - nodefaults
+dependencies:
+  - r-base >=4.5,<4.6
+  - bioconductor-biocversion 3.22.*
+  - bioconductor-scran >=1.38.0,<1.39
+  - bioconductor-scrapper *
+  - bioconductor-biocsingular *
+  - bioconductor-rhdf5 *
+  - bioconductor-delayedarray *
+  - bioconductor-hdf5array *
+  - bioconductor-singlecellexperiment *
+  - bioconductor-anndatar *
+  - r-matrix *
+  - r-yaml *
+  - r-obkit >=0.2.0,<0.3
+  - r-jsonlite *
+  - r-data.table *
